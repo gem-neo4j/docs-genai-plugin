@@ -25,17 +25,7 @@ For more information, see link:{neo4j-docs-base-uri}/cypher-manual/25/queries/se
 | Feature
 | Details
 
-a|
-[source, cypher]
-----
-RETURN ai.text.classify(input, choices, provider, configuration)
-
-RETURN ai.text.score(input, levels, provider, configuration)
-
-RETURN ai.text.predicate(input, condition, provider, configuration)
-
-RETURN ai.text.decide(input, questions, provider, configuration)
-----
+a|New Google Gemini (beta) provider.
 | The functions xref:reference/functions-procedures.adoc#ai-text-classify[`ai.text.classify()`], xref:reference/functions-procedures.adoc#ai-text-score[`ai.text.score()`], xref:reference/functions-procedures.adoc#ai-text-predicate[`ai.text.predicate()`], and xref:reference/functions-procedures.adoc#ai-text-decide[`ai.text.decide()`] now support the `Gemini` provider.
 The provider uses the Gemini Decisions API, which is in beta release.
 
